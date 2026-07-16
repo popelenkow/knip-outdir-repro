@@ -1,0 +1,15 @@
+{
+  "name": "case-3-no-config",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "node build.mjs",
+    "knip": "knip"
+  },
+  "devDependencies": {
+    "knip": "6.27.0"
+  }
+}
